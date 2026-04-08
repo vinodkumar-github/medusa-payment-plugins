@@ -23,7 +23,7 @@
     "@medusajs/cli": "2.7.0",
     "@medusajs/framework": "2.7.0",
     "@medusajs/medusa": "2.7.0",
-    "@mikro-orm/core": "6.4.3",
+    "@mikro-orm/core": "6.6.10",
     "@mikro-orm/knex": "6.4.3",
     "@mikro-orm/migrations": "6.4.3",
     "@mikro-orm/postgresql": "6.4.3",
@@ -49,7 +49,7 @@
     "turbo": "^2.5.4",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.35.0",
-    "vite": "^5.2.11",
+    "vite": "^6.4.2",
     "yalc": "^1.0.0-pre.53"
   },
   "version": "0.0.1"
